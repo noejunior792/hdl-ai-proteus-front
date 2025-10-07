@@ -1,0 +1,49 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1b4b;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background with rounded corners -->
+  <rect width="512" height="512" rx="100" ry="100" fill="url(#bgGradient)"/>
+  
+  <!-- Main cable/connector design -->
+  <g transform="translate(80, 80)">
+    <!-- Left connector (power plug) -->
+    <g>
+      <!-- Plug body -->
+      <rect x="20" y="60" width="60" height="80" rx="30" ry="30" fill="white"/>
+      <!-- Plug pins -->
+      <rect x="35" y="40" width="12" height="30" rx="6" ry="6" fill="white"/>
+      <rect x="53" y="40" width="12" height="30" rx="6" ry="6" fill="white"/>
+      <!-- Plug handle -->
+      <rect x="30" y="150" width="40" height="20" rx="10" ry="10" fill="white"/>
+    </g>
+    
+    <!-- Cable -->
+    <path d="M 80 100 Q 120 60, 160 100 Q 200 140, 240 100 Q 280 60, 320 100" 
+          stroke="white" stroke-width="40" fill="none" stroke-linecap="round"/>
+    
+    <!-- Right connector (device plug) -->
+    <g transform="translate(280, 0)">
+      <!-- Main connector body -->
+      <rect x="20" y="80" width="50" height="60" rx="25" ry="25" fill="white"/>
+      <!-- Connector pins -->
+      <rect x="30" y="60" width="8" height="25" rx="4" ry="4" fill="white"/>
+      <rect x="42" y="60" width="8" height="25" rx="4" ry="4" fill="white"/>
+      <rect x="54" y="60" width="8" height="25" rx="4" ry="4" fill="white"/>
+      <!-- Device representation -->
+      <rect x="15" y="150" width="60" height="40" rx="20" ry="20" fill="white"/>
+      <!-- Device details -->
+      <rect x="25" y="160" width="15" height="8" rx="4" ry="4" fill="#3b82f6"/>
+      <rect x="45" y="160" width="15" height="8" rx="4" ry="4" fill="#3b82f6"/>
+      <rect x="25" y="172" width="40" height="6" rx="3" ry="3" fill="#06b6d4"/>
+    </g>
+  </g>
+  
+  <!-- Subtle highlight for depth -->
+  <ellipse cx="256" cy="180" rx="200" ry="20" fill="rgba(255,255,255,0.1)"/>
+</svg>
